@@ -1,0 +1,14 @@
+# données (trop lourdes pour GitHub, à régénérer avec scripts/prepare_dpe.py)
+*.csv
+data/
+
+# fichiers de travail Power BI et Office
+*.pbip
+*.Report/
+*.SemanticModel/
+.pbi/
+~$*
+*.tmp
+
+# Python
+__pycache__/
