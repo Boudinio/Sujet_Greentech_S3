@@ -18,7 +18,7 @@ Le rapport sert à comparer les logements neufs et anciens, à comparer deux ter
 | Livrable | Lien |
 |---|---|
 | Rapport publié sur Power BI Online | [Dashboard_DPE](https://app.powerbi.com/groups/me/reports/704a24f8-133e-4ca4-a19b-cf6fc0664e95) (accès sur invitation, compte univ-lyon2) |
-| Vidéo de présentation | [video/demo_dashboard_DPE.mp4](video/demo_dashboard_DPE.mp4), lien YouTube à venir |
+| Vidéo de présentation | [video/demo_dashboard_DPE.mp4](video/demo_dashboard_DPE.mp4) ou sur [YouTube](https://youtu.be/eoO4mw_aoQY) |
 | Maquette | [docs/maquette_dashboard_DPE.pdf](docs/maquette_dashboard_DPE.pdf) |
 | Documentation technique | [docs/doc_technique.pdf](docs/doc_technique.pdf) |
 | Documentation fonctionnelle | [docs/doc_fonctionnelle.pdf](docs/doc_fonctionnelle.pdf) |
